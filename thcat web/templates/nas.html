@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>NAS – Thcat</title>
+    <link rel="stylesheet" href="/static/style_nas.css">
+</head>
+<body>
+
+<div class="menu-btn" onclick="toggleMenu()">☰ Menu</div>
+
+<div id="volet" class="volet">
+    <a href="/home">Accueil</a>
+    <a href="/settings">Paramètres</a>
+    <a href="/static/documents/guide.pdf" download>Télécharger le guide PDF</a>
+    <a href="/logout" class="logout">Déconnexion</a>
+</div>
+
+<h1>NAS – Stockage</h1>
+
+<div class="nas-container">
+
+    <div class="container" id="container">
+            <div class="form-container tchat">
+                <form class="nas-form" method="post" enctype="multipart/form-data">
+
+                <h2>Ajouter des fichiers</h2>
+
+                <!-- Upload fichiers -->
+                <label>
+                    <p>Fichier(s)</p>
+                    <input type="file" name="files" multiple required>
+                </label>
+
+                <!-- Visibilité -->
+                <div class="visibility">
+                    <span>Visibilité :</span>
+
+                    <label>
+                        <input type="checkbox" name="visibility" value="private" checked>
+                        Privé
+                    </label>
+
+                    <label>
+                        <input type="checkbox" name="visibility" value="public">
+                        Public
+                    </label>
+                </div>
+
+                <!-- Bouton -->
+                <button type="submit">Envoyer</button>
+
+            </form>
+
+            <div class="nas-view-link">
+                <a href="/nas/view">Voir le contenu du NAS</a>
+            </div>
+        </div>
+
+    </div>
+    <script src="/static/script_nas.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<html >
+<head>
+    <meta charset="UTF-8">
+    <title>Paramètres</title>
+    <link rel="stylesheet" href="/static/style_settings.css">
+</head>
+<body>
+    <div class="menu-btn" onclick="toggleMenu()">☰ Menu</div>
+
+	<div id="volet" class="volet">
+		<a href="home">Accueil</a>
+        <a href="settings">Paramètres</a>
+		<a href="/static/documents/guide.pdf" download>Télécharger le guide PDF</a>
+        <a href="/logout" class="logout">Déconnexion</a>
+	</div>
+
+    <h1>Paramètres de {{ user }}</h1>
+
+    <div class="dashboard">
+        <div class="container" id="container">
+            <div class="form-container update">
+                <form action="/settings/update" method="post">
+                    <h2>Changer d'identifiant</h2>
+                    <label>Nouveau nom d'utilisateur :</label>
+                    <input type="text" name="username" required>
+                    <br>
+                    <label>Nouveau mot de passe :</label>
+                    <input type="password" name="password" required>
+                    <br>
+                    <button type="submit">Mettre à jour</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="container" id="container">
+            <div class="form-container delte">
+                <form action="/settings/delete" method="post" style="margin-top:20px;">
+                    <h2> Supprimer le compte </h2>
+                    <label class="container-label">Attention : cette action est irréversible</label>
+                    <br>
+                    <button type="submit" style="background:red;color:white;">Supprimer le compte</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script_settings.js"></script>
+</body>
+</html>

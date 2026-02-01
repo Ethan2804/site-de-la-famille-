@@ -1,0 +1,202 @@
+body {
+    background-color: #c9d6ff;
+    background: linear-gradient(to right, #e2e2e2, #c9d6ff);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px 0; 
+}
+
+.menu-btn {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    background: #512da8;
+    color: white;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 20px;
+    z-index: 1000;
+}
+
+.volet {
+    position: fixed;
+    top: 0;
+    left: -250px;
+    width: 250px;
+    height: 100vh;
+    background: #5c6bc0;
+    padding-top: 90px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    transition: left 0.5s ease; 
+    z-index: 999;
+    border-radius: 0 40px 40px 0;
+    
+}
+
+.volet.open {
+    left: 0;
+}
+
+.volet a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-size: 18px;
+}
+
+.volet a:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.container{
+    background-color: #fff;
+    border-radius: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.35);
+    position: relative;
+    overflow: hidden;
+    width: 500px;
+    max-width: 100%;
+    min-height: 450px;
+    margin: 30px 0;
+}
+
+.container p{
+    color: #512da8;
+    padding: 0 15px;
+}
+
+.container h2{
+    text-align: center;
+}
+
+.container a{
+    color: #333;
+    font-size: 20px;
+    text-decoration: none;
+    margin: 15px 0 10px;
+    display: block;        
+    text-align: center;
+}
+
+.dashboard {
+    display: flex;
+    flex-wrap: wrap; /* Permet plusieurs lignes */
+    justify-content: center; /* Centre les bulles */
+    gap: 40px; /* Espace entre les bulles */
+    transition: margin-left 0.5s ease;
+}
+
+.container a:hover {
+    color: #e1e100;
+}
+
+.container::after {
+    content: "";
+    position: absolute;
+    bottom: -40px;           /* fait dépasser la vague */
+    left: -20%;
+    width: 140%;
+    height: 120px;
+    background: linear-gradient(
+        135deg,
+        #512da8,
+        #4a6cff
+    );
+    border-radius: 50%;
+}
+
+.volet .logout {
+    margin-top: auto;              /* pousse le bouton en bas */
+    background: #e53835a2;
+    color: white;
+    text-align: center;
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.container button{
+    background-color: #512da8;
+    color: #fff;
+    font-size: 12px;
+    padding: 10px 45px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-top: 10px;
+    cursor: pointer;
+    display: block;
+    margin: 15px auto 0 auto;
+}
+
+.volet .logout:hover {
+    background: #c628286b;
+}
+
+.dashboard.shift {
+    margin-left: 250px; /* même largeur que le volet */
+}
+
+/* Labels généraux */
+.nas-form label {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+/* Input fichier */
+.nas-form input[type="file"] {
+    margin-top: 8px;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background-color: #f7f7f7;
+    cursor: pointer;
+}
+
+/* Bloc visibilité horizontal */
+.visibility {
+    display: flex;           /* passage en flex horizontal */
+    align-items: center;     /* aligne verticalement le texte et les cases */
+    gap: 20px;               /* espace entre chaque label */
+    margin: 15px 0;
+    padding: 10px 15px;
+    border-radius: 12px;
+}
+
+/* Titre "Visibilité :" */
+.visibility span {
+    font-weight: bold;
+    color: #512da8;
+}
+
+/* Labels checkbox horizontal */
+.visibility label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-bottom: 0;       /* plus de marge verticale */
+}
+
+/* Checkbox */
+.visibility input[type="checkbox"] {
+    accent-color: #512da8;
+    cursor: pointer;
+}
+

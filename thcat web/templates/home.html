@@ -1,0 +1,57 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard Thcat</title>
+    <link rel="stylesheet" href="/static/style_home.css">
+</head>
+<body>
+
+    <div class="menu-btn" onclick="toggleMenu()">☰ Menu</div>
+
+	<div id="volet" class="volet">
+		<a href="home">Accueil</a>
+        <a href="settings">Paramètres</a>
+		<a href="/static/documents/guide.pdf" download>Télécharger le guide PDF</a>
+        <a href="/logout" class="logout">Déconnexion</a>
+	</div>
+
+    <h1>Bienvenue, {{ user }} !</h1>
+
+    <div class="dashboard">
+        <div class="container" id="container">
+            <div class="form-container tchat">
+                <h2>Tchat</h2>
+                <p>Discute avec tes amis et tes groupes.</p>
+                <a href="/chat">Accéder au tchat</a>
+            </div>
+        </div>
+
+        <div class="container" id="container">
+             <div class="form-container NAS">
+                <h2>NAS</h2>
+               <p>Accède à ton stockage local.</p>
+                <a href="nas">Accéder au NAS</a>
+            </div>
+        </div>
+
+        <div class="container" id="container">
+            <div class="form-container Tâches à faire">
+               <h2>Tâches à faire</h2>
+                <p>Gère tes tâches et tes projets.</p>
+                <a href="/tasks">Voir les tâches</a>
+            </div>
+       </div>
+
+       <div class="container users-box" id="users-container">
+            <h2>Utilisateurs</h2>
+
+            <ul id="users-list" class="collapsed">
+            <!-- utilisateurs injectés ici -->
+            </ul>
+
+            <button id="toggle-users" class="see-more">Voir plus</button>
+    </div>
+
+    <script src="/static/script_home.js" defer></script>
+</body>
+</html>

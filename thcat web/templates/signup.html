@@ -1,0 +1,49 @@
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/style_signup.css">
+    <title>login</title>
+</head>
+
+<body>
+
+    <div class="container" id="container">
+        <div class="form-container sign-up">
+            <form method="post" action="/signup">
+                <h1>Créer un compte</h1>
+                <input type="text" name="username" placeholder="Nom">
+                <input type="password" name="password" placeholder="Mot de passe">
+                <button>S'inscrire</button>
+            </form>
+        </div>
+        <div class="form-container sign-in">
+            <form method="post" action="/login">
+                <h1>Se connecter</h1>
+                <input type="text" name="username" placeholder="Nom">
+                <input type="password" name="password" placeholder="Mot de passe">
+                <button>Se connecter</button>
+            </form>
+        </div>
+        <div class="toggle-container">
+            <div class="toggle">
+                <div class="toggle-panel toggle-left">
+                    <h1>Bon retour !</h1>
+                    <p></p>
+                    <button class="hidden" id="login">Se connecter</button>
+                </div>
+                <div class="toggle-panel toggle-right">
+                    <h1>Bonjour !</h1>
+                    <p></p>
+                    <button class="hidden" id="register">S'inscrire</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script_signup.js"></script>
+</body>
+
+</html>
+

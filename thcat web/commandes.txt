@@ -1,0 +1,3 @@
+acceder au dossier : cd "C:\Users\ethan\Desktop\thcat web"
+lancer le serveur : python -m uvicorn main:app --host 0.0.0.0 --port 8000 --reload
+verifier la base de donner :  python check_db.py
